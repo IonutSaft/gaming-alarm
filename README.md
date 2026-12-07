@@ -1,4 +1,5 @@
 # Gaming Alarm
+![CI](https://github.com/IonutSaft/gaming-alarm/actions/workflows/ci.yml/badge.svg)
 
 An alarm that arms itself when you open a game.
 
