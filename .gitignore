@@ -29,4 +29,6 @@ build/
 Thumbs.db
 desktop.ini
 
+PLAN.md
+
 # Never ignore uv.lock: it is the reproducible dependency set.
