@@ -44,7 +44,7 @@ testpaths = ["tests"]
 addopts = "-ra --strict-markers --strict-config --cov=gaming_alarm --cov-report=term-missing"
 markers = [
     "ui: requires a display server",
-    "platform: depends on OS-spcific behavior",
+    "platform: depends on OS-specific behavior",
 ]
 
 [tool.coverage.run]
